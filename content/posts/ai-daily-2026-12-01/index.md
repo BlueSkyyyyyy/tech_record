@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-01：94 篇 HF Daily Papers — 世界模型按「回�
 subtitle: "AAAWorld 用 1001 款游戏、11,794 次真人评测定标准；Skill-Venus 搜技能 +6.3% 且调用 −26.4%；LoopTitan 证明匹配预算下参数复用本身几乎不涨点"
 date: 2026-12-01
 draft: false
-weight: 2
+weight: 3
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "世界模型", "agent", "具身智能", "多模态", "推理效率", "评测"]
 categories: ["LLM算法"]
