@@ -3,7 +3,7 @@ title: "AI 日报 2026-11-27：22 篇 HF Daily Papers — 把循环状态关进 
 subtitle: "GDN-2 用对称擦除拿到 O(T) 状态上界，1.6B 的 128K RULER +6.80；OS-Omni 让 Opus 5.5 在六大平台拿 68.5%，人类 77.3%；同题同评估器下 coding agent 写程序渲染视频得 0.923，比最强视频模型高 0.22 以上"
 date: 2026-11-27
 draft: false
-weight: 7
+weight: 8
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "模型架构", "agent", "视频生成", "评测", "具身智能"]
 categories: ["LLM算法"]
