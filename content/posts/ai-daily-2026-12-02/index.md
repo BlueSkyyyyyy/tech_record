@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-02：88 篇 HF Daily Papers — harness 把决定权�
 subtitle: "Freehand 11 个设置全胜官方 harness、平均 +5.1 分且成本 −49%；Sage-Med 85.8% Macro-F1、病理 ICC 0.930；HandsOffBench 与 EnterpriseSim 把「最终交付」变成主指标"
 date: 2026-12-02
 draft: false
-weight: 6
+weight: 7
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "agent", "世界模型", "具身智能", "多模态", "推理效率", "评测"]
 categories: ["LLM算法"]

@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-04：78 篇 HF Daily Papers — GUI 接地按人时计
 subtitle: "Time to Ground 用 9,160 个真实录屏任务与人类专家耗时给 38 个模型排序；SWM2 让 agent 自己推机位与高度（航拍相机误差 −65.9%）；TensorLean 在 143 个生产 kernel 里找出 66 个未知 correctness bug"
 date: 2026-12-04
 draft: false
-weight: 4
+weight: 5
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "GUI agent", "computer use", "世界模型", "具身智能", "视频生成", "训练系统", "形式化验证"]
 categories: ["LLM算法"]

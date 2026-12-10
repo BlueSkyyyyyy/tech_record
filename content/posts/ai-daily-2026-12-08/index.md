@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-08：76 篇 HF Daily Papers — 实时世界模型上�
 subtitle: "Vidu S3 用 MoE 在消费级 GPU 上实时出 1080p；LoEI 审计 24 个具身系统无一满足持续自改进；LoopMax 把循环 Transformer 的解码加速到 9.9×"
 date: 2026-12-08
 draft: false
-weight: 2
+weight: 3
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "世界模型", "视频生成", "具身智能", "agent", "循环 Transformer", "3D 重建", "多模态"]
 categories: ["LLM算法"]

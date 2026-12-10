@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-03：64 篇 HF Daily Papers — 具身评测换 143 �
 subtitle: "EmbodiVerse 用 1,000 任务 / 143 种身体考跨具身泛化，Neso 纯仿真 RL 把 LIBERO-Spatial 从 0.2% 拉到 70.6%；GameSWE 在真实游戏运行时里最好只有 69.0%，Beers 则保住 VLM 理解做像素生成"
 date: 2026-12-03
 draft: false
-weight: 5
+weight: 6
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "具身智能", "世界模型", "多模态", "agent", "推理效率", "训练系统"]
 categories: ["LLM算法"]
