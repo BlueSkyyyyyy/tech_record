@@ -3,7 +3,7 @@ title: "AI 日报 2026-11-30：74 篇 HF Daily Papers — 世界模型开始记�
 subtitle: "EponaX 3.5 万小时驾驶数据、GRPO 后 92.5 PDMS，实车 10 Hz 跑 240 km；BaseRSI 免训练把 harness 收益写进 KV 神经元；LongWM-Bench 用 60–180 秒 rollout 把 12 个世界模型的「重访记忆」拉开"
 date: 2026-11-30
 draft: false
-weight: 9
+weight: 10
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "世界模型", "具身智能", "agent", "多模态生成", "推理加速", "评测"]
 categories: ["LLM算法"]
