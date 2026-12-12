@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-09：56 篇 HF Daily Papers — 自蒸馏的熵校准�
 subtitle: "ECOS 用熵校准稳住奖励外推；RSI-Exam 让 19 个系统在隐藏输入上只跑一次，最高 48.7/100；HarnessTax 量出同模型换 harness 成本差 2.1×"
 date: 2026-12-09
 draft: false
-weight: 3
+weight: 4
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "后训练", "自蒸馏", "递归自改进", "agent", "世界模型", "视频生成", "3D 生成", "量化"]
 categories: ["LLM算法"]

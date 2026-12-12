@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-07：54 篇 HF Daily Papers — agent 上满九小时�
 subtitle: "ORGWorld 用 56 家公司 × 9 小时工作日考出 69.6% 的上限；MSA2 把 KV cache 降 4×、FP8 吞吐拉到 4.48/8.00×；PokéWorld 把小时级的伙伴回忆从 31% 拉到 91%"
 date: 2026-12-07
 draft: false
-weight: 5
+weight: 6
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "agent", "稀疏注意力", "世界模型", "视频生成", "VLA", "具身智能", "agent 安全"]
 categories: ["LLM算法"]

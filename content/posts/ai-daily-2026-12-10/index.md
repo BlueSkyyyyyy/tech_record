@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-10：68 篇 HF Daily Papers — 代码成了万能接�
 subtitle: "Coding2Anything 用「执行 / 完成 / 需求保持」三档重划 agent 评测；CausalViT 在百万 token 下把历史内存压成定长；PsyPhys-Bench 证明 31 个 VLM 读不出心率（r ≤ 0.17）"
 date: 2026-12-10
 draft: false
-weight: 2
+weight: 3
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "agent", "视觉编码器", "世界模型", "VLA", "视频生成", "3D重建", "推理系统", "MoE", "遗忘学习"]
 categories: ["LLM算法"]
