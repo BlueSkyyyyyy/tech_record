@@ -49,7 +49,8 @@ fi
 
 # 先抓数据，确认那天真的有论文（周末/假日可能是 0 篇）
 FETCH_ERR="${HOME}/tmp/ai-daily/.fetch-err"
-if ! python3 code/ai-daily/fetch_papers.py --date "${TARGET_DATE}" \
+# 镜像慢的时候单次抓取能到 5 分钟以上，给个总上限别把定时任务拖死
+if ! timeout 900 python3 code/ai-daily/fetch_papers.py --date "${TARGET_DATE}" \
       --out "${HOME}/tmp/ai-daily/${TARGET_DATE}.json" \
       --brief "${HOME}/tmp/ai-daily/${TARGET_DATE}.md" >"${FETCH_ERR}" 2>&1; then
   cat "${FETCH_ERR}" >>"${LOG}"

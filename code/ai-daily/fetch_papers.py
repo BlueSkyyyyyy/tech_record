@@ -38,13 +38,13 @@ OFFICIAL_PAGE = "https://huggingface.co/papers/date/{date}"
 
 
 # --------------------------------------------------------------------------- 网络
-def fetch(url: str, timeout: int = 40) -> bytes:
+def fetch(url: str, timeout: int = 90) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read()
 
 
-def fetch_json_retry(url_template: str, date: str = "", timeout: int = 45) -> object:
+def fetch_json_retry(url_template: str, date: str = "", timeout: int = 120) -> object:
     """请求 JSON；镜像偶尔会截断长响应，解析失败就降 limit / 重试一次。
 
     url_template 里可用 {date} 与 {limit}。网络层失败立即抛 ValueError（不再试别的
@@ -70,7 +70,7 @@ def _daily_date(entry: dict) -> str:
     return (p.get("submittedOnDailyAt") or "")[:10]
 
 
-def fetch_latest_union(template: str, timeout: int = 30) -> list:
+def fetch_latest_union(template: str, timeout: int = 60) -> list:
     """「最新一批」接口在不同 limit 下会返回**不同的切片**（实测 2026-11-12：
     limit=100 是旧快照、没有当天，limit=30 才有 17 篇），所以按多个 limit 取并集。
     """
@@ -95,7 +95,7 @@ def _entry_id(entry: dict) -> str:
     return ((entry.get("paper") or entry).get("id") or "").strip()
 
 
-def try_sources(date: str, timeout: int = 30) -> tuple[list, str]:
+def try_sources(date: str, timeout: int = 90) -> tuple[list, str]:
     """把各来源的结果**按 paper id 取并集**，返回 (entries, 来源说明)。
 
     为什么要并集而不是「第一个成功的就用」：上游两个接口都会**部分返回**——
