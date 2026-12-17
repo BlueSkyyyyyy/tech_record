@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-14：48 篇 HF Daily Papers — 医学 MoE 登顶、�
 subtitle: "560B/25B 激活的医学 MoE 拿 127 票；OpenSauce 把调试经验蒸馏成平台无关技能，跨 8 仿真器 / 2 真机把成功率从 30% 拉到 89–94%；CollaParte 揭示策略知道做什么、只是不知道何时做"
 date: 2026-12-14
 draft: false
-weight: 3
+weight: 4
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "医学模型", "MoE", "具身智能", "机器人", "世界模型", "agent", "自进化", "评测", "视频生成", "扩散模型", "推理加速"]
 categories: ["LLM算法"]
