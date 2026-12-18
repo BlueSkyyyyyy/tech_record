@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-15：48 篇 HF Daily Papers — 物理开放题被 age
 subtitle: "OpenPhysics-Bench 让 agent 在 30/41 个物理开放问题上超过文献参考并产出 35 个新结果；NexTron 用主机 RAM 存状态，把 2.8T 模型训到百万 token 上下文、BF16 MFU 54.9%；AuxGeoWAM 的几何监督推理时零开销，真机 75.0%"
 date: 2026-12-15
 draft: false
-weight: 3
+weight: 4
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "agent", "自进化", "训练系统", "推理加速", "机器人", "3D", "世界模型", "视频生成", "OCR", "多模态", "评测", "量化"]
 categories: ["LLM算法"]

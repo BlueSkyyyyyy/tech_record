@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-16：39 篇 HF Daily Papers — 全景几何靠预测�
 subtitle: "360°-JEPA 用旋转前后同一射线的表征预测适配全景，85k 全景 1.5 GPU 小时、DINOv3-L 深度涨 10+ 点并拿 232 票；JiT-World 让 agent 搭 3D box、视频模型按 2D box 渲染；CertMem 只在所有修复中都成立时才回答"
 date: 2026-12-16
 draft: false
-weight: 2
+weight: 3
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "世界模型", "3D", "机器人", "具身智能", "agent", "记忆", "多模态", "视频理解", "训练系统", "推理加速", "注意力机制", "MoE"]
 categories: ["LLM算法"]
