@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-11：50 篇 HF Daily Papers — 代码成了通用中�
 subtitle: "3D Coding 用 50 个数据集/71 个 benchmark 给 3D 生成建地图；PyRUA-Coder 用代码动作 + 行级注释替掉思维链，token 省 18–45×；GoodCodeBench 揭出 90.2% 补丁过测试、51.5% 过不了可维护性 review"
 date: 2026-12-11
 draft: false
-weight: 6
+weight: 7
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "代码生成", "3D生成", "世界模型", "具身智能", "VLA", "agent", "harness", "视频生成", "MoE", "训练系统"]
 categories: ["LLM算法"]

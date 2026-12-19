@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-17：46 篇 HF Daily Papers — 人本安全评测登�
 subtitle: "Embodied-SafeWorld 用 21.6K 对危险/安全任务让人本安全缺口现形并拿 192 票；AuraWorld 让 agent 建可执行世界、逐轮审片训渲染器；BOXBOX 在任务中途热改 harness，4 小时加速 1.70×"
 date: 2026-12-17
 draft: false
-weight: 2
+weight: 3
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "具身安全", "世界模型", "agent", "VLA", "视频生成", "记忆", "tokenizer", "可解释性"]
 categories: ["LLM算法"]
