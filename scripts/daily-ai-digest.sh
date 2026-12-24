@@ -133,6 +133,41 @@ miss = sorted(ids - have)
 print(len(ids & have), len(ids), ' '.join(miss))
 PY
 }
+# 本地推理端点会轮换模型 id（2026-12-22 从 ...-1017 换成 ...-1214），换掉之后
+# dsh 每次都以 `INVALID_REQUEST: model_not_found` 秒退，日报连续几天写不出来。
+# 每次跑前对齐一次 profile：配置里的 id 不在端点返回的列表里，就用列表里第一个。
+ensure_dsh_model() {
+  python3 - <<'PYEOF' >>"${LOG}" 2>&1
+import json, re, urllib.request
+from pathlib import Path
+
+base = "http://192.168.36.3:8005/v1"
+try:
+    models = [m["id"] for m in json.load(urllib.request.urlopen(base + "/models", timeout=15))["data"]]
+except Exception as exc:
+    print(f"   模型探测失败（用现有配置）: {exc}")
+    raise SystemExit(0)
+
+prof = Path.home() / ".dsh/profiles/headless/cordis.patch.yml"
+try:
+    text = prof.read_text(encoding="utf-8")
+except FileNotFoundError:
+    raise SystemExit(0)
+ids = re.findall(r"- id: (\S+)", text)
+if set(ids) & set(models):
+    print(f"   模型配置正常: {sorted(set(ids) & set(models))}")
+    raise SystemExit(0)
+if not models:
+    raise SystemExit(0)
+new = models[0]
+for old in set(ids):
+    text = text.replace(old, new)
+prof.write_text(text, encoding="utf-8")
+print(f"   模型 id 已更新: {sorted(set(ids))} -> {new}")
+PYEOF
+}
+ensure_dsh_model
+
 PROMPT="${TASK}"
 for ATTEMPT in 1 2 3 4; do
   log "调用 dsh headless（第 ${ATTEMPT} 轮）..."
@@ -162,7 +197,8 @@ if [[ -f "${DOC}" ]]; then
   python3 code/ai-daily/fix_bold.py --fix "${DOC}" >>"${LOG}" 2>&1 || true
 fi
 
-HUGO_BIN="/tmp/hugo_bin/hugo"
+HUGO_BIN="${HOME}/bin/hugo"
+[[ -x "${HUGO_BIN}" ]] || HUGO_BIN="/tmp/hugo_bin/hugo"
 [[ -x "${HUGO_BIN}" ]] || HUGO_BIN="$(command -v hugo || true)"
 if [[ -n "${HUGO_BIN}" ]]; then
   rm -rf public
@@ -211,8 +247,14 @@ git push -q origin main >>"${LOG}" 2>&1 || { log "push 失败"; exit 4; }
 log "已提交并推送"
 
 sleep 90
-CODE="$(curl -sL --max-time 25 -o /dev/null -w '%{http_code}' \
-  "https://blueskyyyyyy.github.io/tech_record/posts/ai-daily-${TARGET_DATE}/")"
-log "线上 HTTP ${CODE}"
+# 慢网时第一次请求可能超时（2026-12-17 出现过），多试几次再判失败
+CODE=000
+for TRY in 1 2 3 4; do
+  CODE="$(curl -sL --max-time 60 -o /dev/null -w '%{http_code}' \
+    "https://blueskyyyyyy.github.io/tech_record/posts/ai-daily-${TARGET_DATE}/")"
+  log "线上 HTTP ${CODE}（第 ${TRY} 次）"
+  [[ "${CODE}" == "200" ]] && break
+  sleep 20
+done
 [[ "${CODE}" == "200" ]] || { log "线上未生效"; exit 5; }
 log "=== 完成并自检通过：${TARGET_DATE} ==="
