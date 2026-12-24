@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-18：58 篇 HF Daily Papers — 语音深伪泛化登�
 subtitle: "AASIST4 用 26,000 小时 / 42 语料把 15 个公开集的 pooled EER 压到 4.05%；WorldAtlas 用 5,000 条规格横评 44 个世界模型；ESPA 让 1.6T 模型跑进 24GB 笔记本"
 date: 2026-12-18
 draft: false
-weight: 4
+weight: 5
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "语音深伪", "世界模型", "agent", "VLA", "端侧推理", "RL", "视频生成", "评测"]
 categories: ["LLM算法"]
