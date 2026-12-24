@@ -41,9 +41,12 @@ log() { printf '[%s] %s\n' "$(date '+%F %T')" "$*" | tee -a "${LOG}"; }
 cd "${REPO}" || { log "FATAL: repo 不存在 ${REPO}"; exit 1; }
 log "=== 开始：target_date=${TARGET_DATE} ==="
 
-# 已经有文章就跳过（防重跑）
-if [[ -d "content/posts/ai-daily-${TARGET_DATE}" ]]; then
-  log "已存在 content/posts/ai-daily-${TARGET_DATE}/，跳过"
+# 已经有「已提交」的文章就跳过（防重跑）。必须壳和正文都在版本库里才算完成；
+# 只看目录会在上次构建/提交半途失败时误跳过（2026-12-24 就这么漏了 12-21 的正文提交）。
+if [[ -d "content/posts/ai-daily-${TARGET_DATE}" ]] \
+   && git ls-files --error-unmatch "content/posts/ai-daily-${TARGET_DATE}/index.md" >/dev/null 2>&1 \
+   && git ls-files --error-unmatch "code/ai-daily/docs/${TARGET_DATE}.md" >/dev/null 2>&1; then
+  log "已存在并已提交 content/posts/ai-daily-${TARGET_DATE}/，跳过"
   exit 0
 fi
 
