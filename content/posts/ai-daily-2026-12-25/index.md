@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-25：42 篇 HF Daily Papers — 3D 游戏 agent 换需
 subtitle: "3DGameAgentBench 136 票领跑；RSIBench 里 Opus 5 留出集 +8.33pp、GPT-5.5 训练涨留出反跌 8.33pp；PixRenderer 无 VAE 后快 2 倍、显存近半；2KB Token 把 KV 压 64–72 倍"
 date: 2026-12-25
 draft: false
-weight: 3
+weight: 4
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "Agent", "世界模型", "具身智能", "推理系统", "评测", "多模态"]
 categories: ["LLM算法"]
