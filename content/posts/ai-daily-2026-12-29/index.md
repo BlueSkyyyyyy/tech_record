@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-29：36 篇 HF Daily Papers — 全双工语音解耦�
 subtitle: "LLaDA3.0-Live 以 68 票领跑，Talker 首帧约 10ms 且把搜索/电脑操作委派解耦；GWM-Elysium-v1 63 票用状态协议把规划接进流式世界模型，接缝断裂率 17.5% 降到 0.6%；C2A-Kernel-Bench 与 TouchOrPose 等基准开始验收「过程是否可信」"
 date: 2026-12-29
 draft: false
-weight: 2
+weight: 3
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "全双工语音", "世界模型", "Agent", "具身智能", "评测"]
 categories: ["LLM算法"]

@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-22：54 篇 HF Daily Papers — agent 团队自己改�
 subtitle: "SMAT 让 147 个 agent 3 小时造出击败 5 个 SMT-COMP 2026 冠军的求解器；代码检索 6 个 benchmark 上 58.9%–92.6% 的相关候选被错标为负例；AsyncRUA 与 SwiftWAM 把机器人执行推向异步与 0.85B 实时闭环"
 date: 2026-12-22
 draft: false
-weight: 7
+weight: 8
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "agent", "多 agent", "harness", "代码检索", "机器人", "具身智能", "世界模型", "3D生成", "推理优化", "数学", "评测"]
 categories: ["LLM算法"]
