@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-21：36 篇 HF Daily Papers — 图像思维被拆穿�
 subtitle: "Thinking With Images 在 13 个 benchmark 上被拆成分辨率补差；RTE 用模型失败点递归造题，Terminal-Bench 2.1 从 42.70% 升到 62.64%；Delta3R 帧级 delta 记忆把模块峰值内存降约 40%"
 date: 2026-12-21
 draft: false
-weight: 9
+weight: 10
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "多模态", "agent", "世界模型", "3D重建", "机器人", "RL", "模型合并", "推理优化", "数学", "评测"]
 categories: ["LLM算法"]

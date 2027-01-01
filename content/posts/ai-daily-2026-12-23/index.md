@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-23：56 篇 HF Daily Papers — 桌面 agent 混合推
 subtitle: "WorkX 端云路由把云端 token 砍掉 42.61%、API 费用省 38.05%；SIMON 用人形机器人运动程序在 1,856 个场景解出 98.4% 且不更新权重；Nested-MoE 半容量保留 97.1% 精度、省 45.9% BF16 权重"
 date: 2026-12-23
 draft: false
-weight: 7
+weight: 8
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "桌面agent", "机器人", "具身智能", "世界模型", "MoE", "自改进", "安全评测"]
 categories: ["LLM算法"]

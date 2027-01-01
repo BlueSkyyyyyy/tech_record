@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-24：42 篇 HF Daily Papers — 记忆写入模型双 
 subtitle: "MemoraX W1 与 WebsiteBench 各 204 票并列榜首；记忆写入省 52.1% token 只掉 3.13 分；网站重建交互工作流仅 21.8%；OneFlow 单次前向生成把 GR00T 延迟压到 9.77 ms"
 date: 2026-12-24
 draft: false
-weight: 6
+weight: 7
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "Agent", "记忆系统", "机器人", "世界模型", "评测", "3D视觉"]
 categories: ["LLM算法"]
