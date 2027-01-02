@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-30：40 篇 HF Daily Papers — 实时数字人视频�
 subtitle: "YiMu 以 105 票领跑，因果化流式生成 768p/24fps 音视频数字人且 TTFT 900ms；When Agents Can Rewrite Model Weights 89 票证明无梯度改权重可修行为与训练故障；Ruler-SI 48 票按噪声分配验证预算，省 35% token 且同预算多保留 21 个百分点增益"
 date: 2026-12-30
 draft: false
-weight: 3
+weight: 4
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "视频生成", "Agent", "LLM系统", "具身智能", "评测"]
 categories: ["LLM算法"]

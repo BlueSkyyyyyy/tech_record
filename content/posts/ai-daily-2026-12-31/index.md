@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-31：53 篇 HF Daily Papers — 机器人记忆推理�
 subtitle: "WoRV-0 以 108 票领跑，9B VLM 用 401 H200 小时在 RoboMME 拿到 93.1%；OmniALE 94 票考专业音视频长程交付，最强配置仅 62.34/100；Reelvolve 79 票让代码-视频 agent 递归自进化"
 date: 2026-12-31
 draft: false
-weight: 2
+weight: 3
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "机器人", "Agent", "多模态", "世界模型", "评测"]
 categories: ["LLM算法"]

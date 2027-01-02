@@ -3,7 +3,7 @@ title: "AI 日报 2026-12-28：21 篇 HF Daily Papers — 统一 MLLM 边推理�
 subtitle: "Uspace 88 票领跑，单个 4B MLLM 单次前向同时输出深度/位姿并答空间题；ASM 指出 Muon 隐式步长衰减并改为显式角度调度；Talk2Switch 让机器人听懂改需求且不重置环境，指令成功率绝对 +63.83 个百分点"
 date: 2026-12-28
 draft: false
-weight: 5
+weight: 6
 series: ["ai-daily"]
 tags: ["AI 日报", "系列", "论文速览", "多模态", "优化器", "Agent", "具身智能", "世界模型", "评测"]
 categories: ["LLM算法"]
